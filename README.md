@@ -4,7 +4,7 @@ AcaScript is Markup Syntax designed to be more ergonomic than LaTeX while keepin
 Besides making LaTeX like Syntax easier to type, we also want to add more functionality for other scientific disciplines like Chemistry (comparable to LaTeX packages), Computer Science (integrating notebook style REPLs), and general (easy to write diagram engine similar to Mermaid.js).
 
 ## How AcaScript works
-While AcaScript is first and foremost a specification, implementable by anyone in whatever way they see fit, we will also develop our reference projects, like our primary [AcaScript to LaTeX parser]().
+While AcaScript is first and foremost a specification, implementable by anyone in whatever way they see fit, we will also develop our reference projects, like our primary [AcaScript to LaTeX parser](https://github.com/LumenLuminis/MDtoLTranspiler).
 Beyond this we may publish tooling working around AcaScript, like dedicated Text Editors with live rendering etc. AcaScript itself will be forever open source
 
 # AcaScript Specification
